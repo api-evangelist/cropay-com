@@ -64,23 +64,53 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Cropay provides an international card acquiring and payment gateway API tailored for digital businesses, especially dating, social discovery, and live streaming platforms. Their solution supports multi‑currency settlement, fraud and chargeback management, and compliance tools, enabling developers to integrate one‑time card payments, refunds, and billing descriptors via a unified API. Cropay’s documentation offers guides, risk controls, and integration steps for platforms seeking to monetize virtual gifts, pay‑per‑view content, and other digital services.
+Cropay is an international card acquiring and payment gateway brand operated by the Hong Kong company DAYCHECKOUT NETWORK TECHNOLOGY CO., LIMITED, focused on dating, live streaming, short-drama and digital content platforms. Merchants integrate through hosted checkout, embedded checkout or a server API, with 3D Secure 2, idempotency keys, signed payment notifications, and separate sandbox and production credentials. Visa and Mastercard are available after merchant underwriting, JCB needs a separate approval that is not guaranteed, and American Express is not supported. The full integration guide and sandbox credentials are provided after business review.
 
-**Areas:** Company · Payments · API · FinTech · International
+**Areas:** Company · Payments · Fintech · International · Card Acquiring · Payment Gateway · 3D Secure
 
 ## Cropay on APIs.io
 
 Everything profiled for Cropay is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cropay-com/](https://apis.io/providers/cropay-com/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Cropay Payment API](https://apis.io/apis/cropay-com/cropay-com-api/) — Creates payment sessions for hosted checkout, embedded checkout and server-to-server integrations, using one POST /v1/payment-sessions schema across the…
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Cropay Com Webhooks](https://apis.io/asyncapis/cropay-com/cropay-com-webhooks/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Cropay API Rules](https://apis.io/rules/cropay-com/cropay-com-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Cropay Authentication](https://apis.io/security/cropay-com/cropay-com-authentication/)
 - [Cropay Domain Security](https://apis.io/security/cropay-com/cropay-com-domain-security/)
+- [Cropay Trust Center](https://apis.io/security/cropay-com/cropay-com-trust-center/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Cropay Plans Pricing](https://apis.io/plans/cropay-com/cropay-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Cropay Rate Limits](https://apis.io/rate-limits/cropay-com/cropay-com-rate-limits/)
 
 ## Where to find this API
 
@@ -88,7 +118,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://cropay.com/en/)
 - [Documentation](https://cropay.com/en/developers/)
-- [Getting started](https://cropay.com/en/contact)
+- [Getting started](https://cropay.com/en/guides/dating-payment-integration/)
+- [Pricing](https://cropay.com/en/merchant-application/)
+- [Sign up](https://cropay.com/en/merchant-application/)
+- [Support](https://cropay.com/en/cardholder-support/)
+- [Blog](https://cropay.com/en/blog/)
 - [Trust centre](https://cropay.com/en/trust/security-compliance/)
 - [Terms of service](https://cropay.com/en/terms/)
 - [Privacy policy](https://cropay.com/en/privacy/)
@@ -96,25 +130,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 13.2** — emerging · rubric 0.28.0 · scored 2026-11-26
+**Kin Score 12.3** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 48.2 |
+| Discoverability | 39.3 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 4.8 |
 | Developer ergonomics | 21.4 |
 | Access clarity | 23.4 |
 
-**Agent readiness 6.3** — agent-aware
+**Agent readiness 3.2** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | documented (partial credit) |
 | Error Semantics | — |
@@ -133,6 +167,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 11.6** — Payments
 
